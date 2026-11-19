@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../NTP_and_date"
+		},
+		{
+			"name": "Automatic-school-bell-based-on-ESP8266",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
